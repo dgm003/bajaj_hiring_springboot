@@ -82,7 +82,3 @@ GROUP BY e1.EMP_ID, e1.FIRST_NAME, e1.LAST_NAME, d.DEPARTMENT_NAME
 ORDER BY e1.EMP_ID DESC
 ```
 
-## Submission
-- **GitHub Repository**: [Your Repository URL]
-- **JAR File**: `target/rvq-0.0.1-SNAPSHOT.jar`
-- **Submission Form**: https://forms.office.com/r/BJ76UXXKqe
